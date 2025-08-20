@@ -1,0 +1,11 @@
+# Python / venv
+__pycache__/
+.pytest_cache/
+.venv/
+
+# Env and secrets
+.env
+
+# IDE
+.idea/
+.vscode/
